@@ -1,0 +1,16 @@
+schema: workflow/2022.04
+name: test request Mindee API
+steps:
+- namespace: code
+  runtime: nodejs20.x
+  uses: "./code/entry.js"
+  props:
+    __configurableProps:
+    - type: app
+      app: mindee
+      name: mindee
+      authType: keys
+      appId: app_WnhPyr
+    mindee:
+      authProvisionId: apn_9whQr9x
+
